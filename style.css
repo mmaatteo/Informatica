@@ -18,11 +18,19 @@ color: #201e1b;
 background-color: #fad7ca;
 }
 
-.riga {
-display: flex;
+.descrizione {
+margin: 200;
+text-align: center;
+font-size: 20px
 }
 
-.scheda {
+
+.riga {
+display: flex;
+margin-top: 300px;
+}
+
+.rettangoli {
 width: 30%;
 margin: 10px;
 padding: 15px;
@@ -31,7 +39,7 @@ border: 1px solid #ffffff;
 border-radius: 10px;
 }
 
-.scheda-titolo {
+.rettangoli-titolo {
 color: #6c5b7b;
 font-weight: bold;
 text-transform: uppercase;
