@@ -3,11 +3,11 @@
     <head>
         <meta charset="utf-8">
         <title>Elenco libri disponibili</title>
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
     </head>
     <body>
         <h1 class="titolo-pagina"> Elenco libri: </h1>
-        <a href="index.html">
+        <a href="{{ url_for('index') }}">
             <span class="button">Torna alla pagina principale</span>
         </a>
     </body>

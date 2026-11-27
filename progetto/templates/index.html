@@ -3,7 +3,7 @@
     <head>
         <meta charset="utf-8">
         <title>Sito recensione libri</title>
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
     </head>
     <body>
 
@@ -20,7 +20,7 @@
           <div class="rettangoli">
             <div class="rettangoli-titolo">Elenco libri</div>
             <p>Libri aggiunti e recensiti. </p>
-            <a href="Elenco_libri.html">
+            <a href="{{ url_for('Elenco_libri') }}">
             <span class="button">Clicca qua</span>
             </a>
           </div>
@@ -28,7 +28,7 @@
           <div class="rettangoli">
             <div class="rettangoli-titolo">Recensioni utenti</div>
             <p> Recensioni degli utenti.</p>
-            <a href="Recensione_libri.html">
+            <a href="{{ url_for('Recensione_libri') }}">
             <span class="button">Clicca qua</span>
             </a>
           </div>
@@ -36,7 +36,7 @@
           <div class="rettangoli">
             <div class="rettangoli-titolo">Aggiungi recensione</div>
             <p>Aggiungi la tua opinione.</p>
-            <a href="Aggiungi_recensione.html">
+            <a href="{{ url_for('Aggiungi_recensione') }}">
             <span class="button">Clicca qua</span>
             </a>
           </div>
