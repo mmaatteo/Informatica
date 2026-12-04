@@ -67,3 +67,29 @@ h1 {
   width: 13.5%;
   height: auto;
 }
+
+.contenitore_libro {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .inserisci_titolo {
+    flex: 1;
+    padding: 8px;
+  }
+
+  .inserisci_recensione {
+    flex: 2;
+    min-height: 100px;
+    padding: 8px;
+  }
+
+ .titolo_secondario {
+  color: #6c5b7b;          
+  margin-top: 100px;              
+  padding: 15px 0;         
+  width: 100%;              
+  text-align: left;  
+}
+ 
