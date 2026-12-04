@@ -17,5 +17,13 @@ def Elenco_libri():
 def Recensione_libri():
     return render_template("Recensione_libri.html")
 
+@app.route("/homepage")
+def homepage():
+    return render_template("homepage.html")
+
+@app.route("/base")
+def base():
+    return render_template("base.html")
+
 if __name__ == "__main__":
     app.run(debug= True)

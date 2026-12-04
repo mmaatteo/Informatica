@@ -1,15 +1,8 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <title>Aggiungi recensione</title>
-        <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
-    </head>
-    <body>
-        <h1 class="titolo_secondario"> Aggiungi recensione: </h1>
-        <a href="{{ url_for('index') }}">
-            <span class="button">Torna alla pagina principale</span><br><br> </a>
-
+{%extends "base.html"%}
+{&block titolo_pulsante%}<h1 class="titolo_secondario"> Aggiungi recensione: </h1>
+    <a href="{{ url_for('index') }}">
+    <span class="button">Torna alla pagina principale</span><br><br> </a>{%endblock%}
+{%block contenuto%}
 <form class="contenitore_libro">
   <input type="text" class="inserisci_titolo" name="titolo" placeholder="Inserisci titolo libro">
   <textarea class="inserisci_recensione" name="recensione" placeholder="Inserisci qua la tua recensione"></textarea>
@@ -17,8 +10,5 @@
     <input type="date" id="inizio" name="inizio">
     <label for="fine">Data di fine libro</label>
     <input type="date" id="fine" name="fine">
-</form>
-       
-
-    </body>
-</html>
+</form>     
+{%endblock%}

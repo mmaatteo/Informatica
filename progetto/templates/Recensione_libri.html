@@ -1,14 +1,6 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="utf-8">
-        <title>Recensioni libri</title>
-        <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
-    </head>
-    <body>
+{%extends "base.html"%}
+{%block titolo_pulsante%}
         <h1 class="titolo_secondario"> Recensioni libri: </h1>
         <a href="{{ url_for('index') }}">
-            <span class="button">Torna alla pagina principale</span>
-        </a>
-    </body>
-</html>
+            <span class="button">Torna alla pagina principale</span></a>
+{%endblock%}
