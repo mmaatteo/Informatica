@@ -3,7 +3,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def index():
-    return render_template("index.html")
+    return render_template("homepage.html")
 
 @app.route("/Aggiungi_recensione")
 def Aggiungi_recensione():
@@ -17,9 +17,9 @@ def Elenco_libri():
 def Recensione_libri():
     return render_template("Recensione_libri.html")
 
-@app.route("/homepage")
+@app.route("/index")
 def homepage():
-    return render_template("homepage.html")
+    return render_template("index.html")
 
 @app.route("/base")
 def base():
