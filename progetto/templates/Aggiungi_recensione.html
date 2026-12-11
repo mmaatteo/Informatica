@@ -1,8 +1,8 @@
 {%extends "base.html"%}
 {%block titolo_pulsante%}
-<h1 class="titolo_secondario"> Aggiungi recensione: </h1>
-    <a href="{{ url_for('index') }}">
-    <span class="button">Torna alla pagina principale</span><br><br> </a>{%endblock%}
+<a href="{{ url_for('index') }}" class="button">Torna alla pagina principale</a><br>
+<h1 class="titolo_secondario"> Aggiungi recensione: </h1><br>
+{%endblock%}
 {%block contenuto%}
 <form class="contenitore_libro">
   <input type="text" class="inserisci_titolo" name="titolo" placeholder="Inserisci titolo libro">
